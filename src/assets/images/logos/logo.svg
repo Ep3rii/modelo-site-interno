@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="96" viewBox="0 0 300 96">
+  <title>Logo da organização</title>
+  <rect x="2" y="2" width="92" height="92" rx="20" fill="#1e3a8a"/>
+  <path d="M48 22 74 36v24L48 74 22 60V36z" fill="none" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
+  <circle cx="48" cy="48" r="9" fill="#fbbf24"/>
+  <text x="110" y="46" font-family="system-ui, sans-serif" font-size="26" font-weight="700" fill="#1e293b">Sua Organização</text>
+  <text x="110" y="74" font-family="system-ui, sans-serif" font-size="16" fill="#475569">Portal interno</text>
+</svg>
