@@ -196,3 +196,9 @@ internacional ou global), imagem opcional e link opcional.
 ### Segurança (`portal-seguranca.php`)
 
 Veja a seção [Segurança](#segurança).
+
+## Licença
+
+Código distribuído sob a licença [MIT](LICENSE). Projetos criados a partir deste modelo podem adotar outra licença,
+desde que mantenham o aviso de copyright do modelo. Para relatar uma vulnerabilidade, veja a
+[política de segurança](SECURITY.md).
